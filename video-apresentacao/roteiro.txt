@@ -1,0 +1,25 @@
+Apresentamos o Tempestivo, um sistema web para advogados autônomos. Seu objetivo é evitar a perda de prazos e apoiar o recebimento de honorários.
+
+Os requisitos principais são: custo zero, dados isolados por conta, telas em português e uso em celular, tablet e computador.
+
+Foram implementados o cadastro de clientes e processos, com busca e arquivamento.
+
+A calculadora aplica regras do CPC e da CLT, em dias úteis, para o TJSP e o TRT da segunda região. Cada passo é explicado. O cálculo é auxiliar e deve ser conferido.
+
+O advogado registra sua conferência, e o sistema mantém o histórico das alterações.
+
+Alertas por e-mail avisam antes do vencimento. Sem conferência na véspera, um substituto convidado pode ser avisado.
+
+O leitor de intimações gera apenas um rascunho. O prazo só existe após a confirmação do advogado.
+
+Os honorários são acompanhados por parcelas, com cobrança pronta para o WhatsApp.
+
+O sistema inclui audiências, quadro de tarefas e agenda no celular.
+
+O painel reúne o que exige atenção. É possível exportar os dados ou excluir a conta, em apoio à LGPD.
+
+Foram utilizados Next.js, TypeScript e PostgreSQL, com testes automatizados.
+
+Permanecem pendentes a validação jurídica das regras e a publicação completa em produção.
+
+Tempestivo. Obrigado.
